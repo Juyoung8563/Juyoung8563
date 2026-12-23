@@ -17,8 +17,9 @@
 
   ## 🔎 Project
   #### ⭐️ Community Crawler (`Python` / `Django`)
-  샌드박스 커뮤니티 유해 게시글 수집 및 검수 서비스<br/>
+  샌드박스 커뮤니티 유해 게시글 수집 및 모니터링 시스템<br/>
   관리자 검수 페이지 기획 & 개발<br/>
+  검수 데이터 파이프라인 설계<br/>
   <br/>
   #### 🎟️ Ticketmon (`Java` / `SpringBoot`) 
   대규모 트래픽 환경의 실시간 콘서트 티케팅 서비스<br/>
